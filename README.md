@@ -1,3 +1,3 @@
-# 修凡项目经营台账 · 桌面客户端更新包
+# Project Ledger Desktop Releases
 
-此仓库仅用于发布桌面客户端安装包与更新清单（latest.yml）。
+Installer packages and update manifest (latest.yml) for the desktop client.
